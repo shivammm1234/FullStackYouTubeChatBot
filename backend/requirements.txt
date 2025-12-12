@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pydantic
+youtube-transcript-api
+langchain
+langchain_community
+faiss-cpu
+langchain_google_genai
+sentence-transformers
+python-dotenv
